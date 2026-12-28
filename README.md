@@ -1,25 +1,13 @@
+# Hi, I'm Abdullah Alboon 👋
+Computer Science student | Network Security & Full-Stack Development
 
-![](https://komarev.com/ghpvc/?username=fadihattab&label=Profile+Views)
-# Hi, I'm abdullah alboun👋
+## About
+- Final semester at Jadara University
+- Diploma in Network and Information Security
+- Graduation project: Windows Server environment for a hospital
 
-## AWS Solutions Architect | Full Stack Developer | IT Trainer
+## Skills
+Windows Server · Active Directory · DNS · DHCP · Python · C++ · HTML
 
-## Tech Stack
-
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="50"/>
-</p>
-### Technologies
-
-- Flutter
-- React
-- Node.js
-- PHP
-- AWS
-- WordPress
-
----
+## Contact
+[LinkedIn](https://www.linkedin.com/in/abdullah-alboun-346b13331)
