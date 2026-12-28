@@ -1,4 +1,6 @@
 # Hi, I'm Abdullah Alboon 👋
+![Profile Views](https://komarev.com/ghpvc/?username=abdboun&label=Profile%20Views&color=blue)
+
 Computer Science student | Network Security & Full-Stack Development
 
 ## About
